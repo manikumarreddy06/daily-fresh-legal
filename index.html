@@ -1,0 +1,690 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the Terms and Conditions for Daily Fresh. Understand our ordering, delivery, payment, cancellation and refund policies.">
+    <meta name="theme-color" content="#16834a">
+
+    <title>Terms & Conditions | Daily Fresh</title>
+
+    <style>
+        :root {
+            --primary: #16834a;
+            --primary-dark: #106638;
+            --background: #f6faf7;
+            --surface: #ffffff;
+            --text: #26332b;
+            --muted: #69776e;
+            --border: #e5ece7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", Roboto, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.75;
+        }
+
+        header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            max-width: 1100px;
+            margin: auto;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            font-size: 27px;
+        }
+
+        .nav-label {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #e3f6e9, #f4fbf5);
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 42px);
+            color: #174d2e;
+            margin-bottom: 12px;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .updated {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 6px 15px;
+            background: white;
+            border: 1px solid #d8eadd;
+            border-radius: 30px;
+            color: var(--primary-dark);
+            font-size: 13px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .toc {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px;
+            position: sticky;
+            top: 95px;
+        }
+
+        .toc h3 {
+            font-size: 16px;
+            margin-bottom: 14px;
+            color: #174d2e;
+        }
+
+        .toc a {
+            display: block;
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 13px;
+            padding: 6px 0;
+            transition: color 0.2s;
+        }
+
+        .toc a:hover {
+            color: var(--primary);
+        }
+
+        .content {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 38px;
+        }
+
+        .intro {
+            margin-bottom: 30px;
+            color: #526057;
+        }
+
+        .section {
+            padding: 25px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section:last-of-type {
+            border-bottom: none;
+        }
+
+        .section h2 {
+            font-size: 19px;
+            color: #174d2e;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .section p {
+            font-size: 14px;
+            color: #526057;
+            margin-bottom: 12px;
+        }
+
+        .section ul {
+            padding-left: 22px;
+            margin: 12px 0;
+        }
+
+        .section li {
+            font-size: 14px;
+            color: #526057;
+            margin-bottom: 8px;
+            padding-left: 4px;
+        }
+
+        .contact-box {
+            background: #f0f8f2;
+            border: 1px solid #dcefe0;
+            padding: 22px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        .contact-box p {
+            margin-bottom: 8px;
+        }
+
+        .contact-box a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .acknowledgement {
+            background: #f0f8f2;
+            border-left: 4px solid var(--primary);
+            padding: 18px 20px;
+            margin-top: 25px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        footer {
+            background: #ffffff;
+            border-top: 1px solid var(--border);
+            padding: 28px 20px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        footer strong {
+            color: var(--primary);
+        }
+
+        @media (max-width: 800px) {
+            .container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                margin: 25px auto;
+                padding: 0 15px;
+            }
+
+            .toc {
+                position: static;
+            }
+
+            .toc-links {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2px 15px;
+            }
+
+            .content {
+                padding: 24px 20px;
+            }
+
+            .hero {
+                padding: 45px 15px;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .toc-links {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-label {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="brand">
+            <span class="brand-icon">🥬</span>
+            Daily Fresh
+        </a>
+        <span class="nav-label">Legal Information</span>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Terms & Conditions</h1>
+    <p>Please read these terms carefully before using Daily Fresh.</p>
+    <span class="updated">Last Updated: [Date]</span>
+</section>
+
+<main class="container">
+
+    <aside class="toc">
+        <h3>On this page</h3>
+        <div class="toc-links">
+            <a href="#about">1. About Daily Fresh</a>
+            <a href="#eligibility">2. User Eligibility</a>
+            <a href="#products">3. Product Information</a>
+            <a href="#prices">4. Prices</a>
+            <a href="#orders">5. Orders</a>
+            <a href="#delivery">6. Delivery</a>
+            <a href="#quality">7. Fresh Products and Quality</a>
+            <a href="#cancellation">8. Cancellation</a>
+            <a href="#refunds">9. Refunds</a>
+            <a href="#payments">10. Payments</a>
+            <a href="#offers">11. Offers and Discounts</a>
+            <a href="#responsibilities">12. Customer Responsibilities</a>
+            <a href="#account">13. Account Suspension</a>
+            <a href="#intellectual">14. Intellectual Property</a>
+            <a href="#third-party">15. Third-Party Services</a>
+            <a href="#availability">16. Service Availability</a>
+            <a href="#liability">17. Limitation of Liability</a>
+            <a href="#privacy">18. Privacy</a>
+            <a href="#changes">19. Changes to Terms</a>
+            <a href="#law">20. Governing Law</a>
+            <a href="#contact">21. Contact Us</a>
+        </div>
+    </aside>
+
+    <article class="content">
+
+        <p class="intro">
+            Welcome to Daily Fresh. These Terms & Conditions govern
+            your use of the Daily Fresh mobile application and related
+            services.
+            <br><br>
+            By downloading, accessing, or using Daily Fresh, you agree
+            to these Terms & Conditions. If you do not agree with
+            these terms, please do not use the application.
+        </p>
+
+        <section class="section" id="about">
+            <h2>1. About Daily Fresh</h2>
+            <p>
+                Daily Fresh is an online platform that allows customers
+                to browse and order fresh vegetables, fruits, groceries,
+                and other products offered through the application.
+            </p>
+            <p>
+                Daily Fresh may update, add, remove, or discontinue
+                products and services at any time.
+            </p>
+        </section>
+
+        <section class="section" id="eligibility">
+            <h2>2. User Eligibility</h2>
+            <p>
+                You must provide accurate information when creating
+                an account or placing an order.
+            </p>
+            <p>
+                You are responsible for maintaining the confidentiality
+                of your account information and for all activities
+                carried out through your account.
+            </p>
+        </section>
+
+        <section class="section" id="products">
+            <h2>3. Product Information</h2>
+            <p>
+                We make reasonable efforts to ensure that product names,
+                descriptions, prices, images, quantities, and availability
+                shown in the application are accurate.
+            </p>
+            <p>
+                However, fresh products may naturally vary in size,
+                colour, weight, and appearance.
+            </p>
+            <p>
+                Product images are for illustration purposes and may
+                not exactly represent the delivered product.
+            </p>
+        </section>
+
+        <section class="section" id="prices">
+            <h2>4. Prices</h2>
+            <p>
+                All prices displayed in the application are subject
+                to change without prior notice.
+            </p>
+            <p>
+                The final price payable will be shown before you confirm
+                your order.
+            </p>
+            <p>
+                Applicable delivery charges, discounts, offers, or
+                other charges will be displayed where applicable.
+            </p>
+        </section>
+
+        <section class="section" id="orders">
+            <h2>5. Orders</h2>
+            <p>
+                When you place an order through Daily Fresh, you are
+                making a request to purchase the selected products.
+            </p>
+            <p>
+                An order is considered accepted only after confirmation
+                by Daily Fresh.
+            </p>
+            <p>We reserve the right to cancel or refuse an order in situations including:</p>
+            <ul>
+                <li>Product unavailability</li>
+                <li>Incorrect product or price information</li>
+                <li>Delivery-area limitations</li>
+                <li>Suspected fraudulent activity</li>
+                <li>Incorrect customer information</li>
+                <li>Operational or technical issues</li>
+            </ul>
+            <p>
+                If an order is cancelled after payment, any eligible
+                refund will be processed through the applicable
+                payment method.
+            </p>
+        </section>
+
+        <section class="section" id="delivery">
+            <h2>6. Delivery</h2>
+            <p>
+                We will make reasonable efforts to deliver orders
+                within the estimated delivery time shown in the application.
+            </p>
+            <p>
+                Delivery times may vary because of traffic, weather,
+                product availability, operational issues, or other
+                circumstances beyond our reasonable control.
+            </p>
+            <p>
+                The customer is responsible for providing a correct
+                delivery address and contact information.
+            </p>
+            <p>
+                If the customer is unavailable at the delivery location,
+                additional delivery attempts or cancellation may be
+                subject to applicable charges or policies.
+            </p>
+        </section>
+
+        <section class="section" id="quality">
+            <h2>7. Fresh Products and Quality</h2>
+            <p>
+                Because many Daily Fresh products are fresh or perishable,
+                customers should inspect products after delivery.
+            </p>
+            <p>
+                If you receive damaged, spoiled, incorrect, or
+                substantially different products, please contact
+                Daily Fresh as soon as reasonably possible after
+                delivery with the relevant order details and,
+                where appropriate, photographs.
+            </p>
+            <p>
+                We will review the complaint and may provide a
+                replacement, refund, credit, or other appropriate
+                resolution depending on the circumstances.
+            </p>
+        </section>
+
+        <section class="section" id="cancellation">
+            <h2>8. Cancellation</h2>
+            <p>
+                Customers may request cancellation of an order before
+                it has been prepared or dispatched.
+            </p>
+            <p>
+                Once an order has been prepared or dispatched,
+                cancellation may not be possible.
+            </p>
+            <p>
+                For perishable products, cancellation and refund
+                eligibility may be subject to additional restrictions.
+            </p>
+        </section>
+
+        <section class="section" id="refunds">
+            <h2>9. Refunds</h2>
+            <p>
+                Where a refund is approved, it will normally be
+                processed through the original payment method
+                or another suitable method.
+            </p>
+            <p>
+                Refund processing times may depend on the payment
+                provider or banking institution.
+            </p>
+            <p>
+                Daily Fresh may investigate refund requests to prevent
+                fraudulent or abusive claims.
+            </p>
+        </section>
+
+        <section class="section" id="payments">
+            <h2>10. Payments</h2>
+            <p>
+                Payments may be processed through third-party payment
+                providers or supported payment methods.
+            </p>
+            <p>
+                Daily Fresh does not store complete card, UPI, or
+                other payment credentials unless specifically stated
+                in the Privacy Policy.
+            </p>
+            <p>
+                Customers must provide accurate payment information
+                and must not use another person's payment method
+                without authorization.
+            </p>
+        </section>
+
+        <section class="section" id="offers">
+            <h2>11. Offers and Discounts</h2>
+            <p>
+                Daily Fresh may provide promotional offers, discounts,
+                coupons, or other benefits.
+            </p>
+            <p>
+                Offers may have specific eligibility requirements,
+                validity periods, product restrictions, usage limits,
+                or minimum order values.
+            </p>
+            <p>
+                Daily Fresh reserves the right to modify or withdraw
+                an offer where permitted by applicable law.
+            </p>
+        </section>
+
+        <section class="section" id="responsibilities">
+            <h2>12. Customer Responsibilities</h2>
+            <p>You agree:</p>
+            <ul>
+                <li>Not to misuse the application.</li>
+                <li>Not to provide false or misleading information.</li>
+                <li>Not to attempt unauthorized access to the application or its systems.</li>
+                <li>Not to interfere with the operation or security of the application.</li>
+                <li>Not to use the application for fraudulent or unlawful purposes.</li>
+                <li>To provide accurate delivery and contact information.</li>
+            </ul>
+        </section>
+
+        <section class="section" id="account">
+            <h2>13. Account Suspension or Termination</h2>
+            <p>
+                Daily Fresh may suspend or terminate an account where
+                there is reasonable evidence of fraud, abuse, unlawful
+                activity, repeated misuse, or violation of these
+                Terms & Conditions.
+            </p>
+            <p>
+                Users may also request deletion of their account
+                in accordance with our Privacy Policy.
+            </p>
+        </section>
+
+        <section class="section" id="intellectual">
+            <h2>14. Intellectual Property</h2>
+            <p>
+                The Daily Fresh name, logo, application design, text,
+                graphics, images, software, and other content are
+                owned by or licensed to Daily Fresh unless otherwise
+                stated.
+            </p>
+            <p>
+                You may not copy, reproduce, modify, distribute, sell,
+                or commercially exploit such content without prior
+                permission.
+            </p>
+        </section>
+
+        <section class="section" id="third-party">
+            <h2>15. Third-Party Services</h2>
+            <p>
+                Daily Fresh may use third-party services for payment
+                processing, delivery, analytics, notifications,
+                hosting, authentication, or other functionality.
+            </p>
+            <p>
+                Use of such services may also be subject to the
+                terms and privacy policies of those third parties.
+            </p>
+        </section>
+
+        <section class="section" id="availability">
+            <h2>16. Service Availability</h2>
+            <p>
+                We aim to keep Daily Fresh available and functioning
+                properly, but we do not guarantee that the application
+                will always be uninterrupted, error-free, or available
+                at all times.
+            </p>
+            <p>
+                Temporary interruptions may occur because of
+                maintenance, technical problems, network issues,
+                or circumstances beyond our reasonable control.
+            </p>
+        </section>
+
+        <section class="section" id="liability">
+            <h2>17. Limitation of Liability</h2>
+            <p>
+                To the extent permitted by applicable law, Daily Fresh
+                will not be responsible for indirect, incidental,
+                special, or consequential losses arising from the
+                use or inability to use the application or services.
+            </p>
+            <p>
+                Nothing in these Terms is intended to exclude or
+                limit any liability that cannot legally be excluded
+                or limited under applicable law.
+            </p>
+        </section>
+
+        <section class="section" id="privacy">
+            <h2>18. Privacy</h2>
+            <p>
+                Your use of Daily Fresh is also governed by our
+                Privacy Policy, which explains how we collect,
+                use, store, and share information.
+            </p>
+            <p>
+                The Privacy Policy should be available inside the
+                application and through a publicly accessible webpage
+                linked from the Google Play listing.
+            </p>
+        </section>
+
+        <section class="section" id="changes">
+            <h2>19. Changes to These Terms</h2>
+            <p>
+                Daily Fresh may update these Terms & Conditions
+                from time to time.
+            </p>
+            <p>
+                Updated terms will be made available through the
+                application or website. Your continued use of
+                Daily Fresh after an update constitutes acceptance
+                of the updated terms, to the extent permitted
+                by applicable law.
+            </p>
+        </section>
+
+        <section class="section" id="law">
+            <h2>20. Governing Law</h2>
+            <p>
+                These Terms & Conditions shall be governed by
+                the applicable laws of India.
+            </p>
+            <p>
+                Any disputes will be subject to the jurisdiction
+                of the appropriate courts in
+                <strong>[City, Telangana, India]</strong>,
+                unless otherwise required by applicable law.
+            </p>
+        </section>
+
+        <section class="section" id="contact">
+            <h2>21. Contact Us</h2>
+            <p>
+                For questions, complaints, refunds, or other support,
+                please contact us using the details below:
+            </p>
+
+            <div class="contact-box">
+                <p><strong>Daily Fresh</strong></p>
+                <p>Email: [your email address]</p>
+                <p>Phone/WhatsApp: [your phone number]</p>
+                <p>Address: [your business address]</p>
+                <p>Website: [your website]</p>
+            </div>
+        </section>
+
+        <div class="acknowledgement">
+            By using Daily Fresh, you acknowledge that you have
+            read and agree to these Terms & Conditions.
+        </div>
+
+    </article>
+
+</main>
+
+<footer>
+    <p>
+        © <span id="year"></span> <strong>Daily Fresh</strong>.
+        All rights reserved.
+    </p>
+    <p>Freshness delivered to your doorstep.</p>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
