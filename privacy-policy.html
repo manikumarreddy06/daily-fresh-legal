@@ -1,0 +1,766 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the Daily Fresh Privacy Policy to understand how we collect, use, store, and protect your personal information.">
+    <meta name="theme-color" content="#16834a">
+
+    <title>Privacy Policy | Daily Fresh</title>
+
+    <style>
+        :root {
+            --primary: #16834a;
+            --primary-dark: #106638;
+            --background: #f6faf7;
+            --surface: #ffffff;
+            --text: #26332b;
+            --muted: #69776e;
+            --border: #e5ece7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", Roboto, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.75;
+        }
+
+        header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            max-width: 1100px;
+            margin: auto;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            font-size: 27px;
+        }
+
+        .nav-label {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #e3f6e9, #f4fbf5);
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 42px);
+            color: #174d2e;
+            margin-bottom: 12px;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .updated {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 6px 15px;
+            background: white;
+            border: 1px solid #d8eadd;
+            border-radius: 30px;
+            color: var(--primary-dark);
+            font-size: 13px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .toc {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px;
+            position: sticky;
+            top: 95px;
+        }
+
+        .toc h3 {
+            font-size: 16px;
+            margin-bottom: 14px;
+            color: #174d2e;
+        }
+
+        .toc a {
+            display: block;
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 13px;
+            padding: 6px 0;
+            transition: color 0.2s;
+        }
+
+        .toc a:hover {
+            color: var(--primary);
+        }
+
+        .content {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 38px;
+        }
+
+        .intro {
+            margin-bottom: 30px;
+            color: #526057;
+        }
+
+        .section {
+            padding: 25px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section:last-of-type {
+            border-bottom: none;
+        }
+
+        .section h2 {
+            font-size: 19px;
+            color: #174d2e;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .section h3 {
+            font-size: 15px;
+            color: #304d3a;
+            margin: 18px 0 8px;
+        }
+
+        .section p {
+            font-size: 14px;
+            color: #526057;
+            margin-bottom: 12px;
+        }
+
+        .section ul {
+            padding-left: 22px;
+            margin: 12px 0;
+        }
+
+        .section li {
+            font-size: 14px;
+            color: #526057;
+            margin-bottom: 8px;
+            padding-left: 4px;
+        }
+
+        .contact-box {
+            background: #f0f8f2;
+            border: 1px solid #dcefe0;
+            padding: 22px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        .contact-box p {
+            margin-bottom: 8px;
+        }
+
+        .contact-box a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .acknowledgement {
+            background: #f0f8f2;
+            border-left: 4px solid var(--primary);
+            padding: 18px 20px;
+            margin-top: 25px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .policy-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 12px;
+        }
+
+        .policy-links a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        footer {
+            background: #ffffff;
+            border-top: 1px solid var(--border);
+            padding: 28px 20px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        footer strong {
+            color: var(--primary);
+        }
+
+        @media (max-width: 800px) {
+            .container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                margin: 25px auto;
+                padding: 0 15px;
+            }
+
+            .toc {
+                position: static;
+            }
+
+            .toc-links {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2px 15px;
+            }
+
+            .content {
+                padding: 24px 20px;
+            }
+
+            .hero {
+                padding: 45px 15px;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .toc-links {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-label {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">🥬</span>
+            Daily Fresh
+        </a>
+        <span class="nav-label">Legal Information</span>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Privacy Policy</h1>
+    <p>Your privacy matters to us. Learn how we handle your information.</p>
+    <span class="updated">Last Updated: [Date]</span>
+</section>
+
+<main class="container">
+
+    <aside class="toc">
+        <h3>On this page</h3>
+
+        <div class="toc-links">
+            <a href="#information">1. Information We Collect</a>
+            <a href="#location">2. Location Information</a>
+            <a href="#usage">3. How We Use Your Information</a>
+            <a href="#sharing">4. Sharing of Information</a>
+            <a href="#payment">5. Payment Security</a>
+            <a href="#security">6. Data Security</a>
+            <a href="#retention">7. Data Retention</a>
+            <a href="#deletion">8. Account Deletion</a>
+            <a href="#children">9. Children's Privacy</a>
+            <a href="#third-party">10. Third-Party Services</a>
+            <a href="#notifications">11. Notifications</a>
+            <a href="#choices">12. Your Privacy Choices</a>
+            <a href="#changes">13. Changes to This Policy</a>
+            <a href="#contact">14. Contact Us</a>
+            <a href="#consent">15. Consent</a>
+        </div>
+    </aside>
+
+    <article class="content">
+
+        <div class="intro">
+            <p>
+                Daily Fresh ("Daily Fresh", "we", "us", or "our")
+                respects your privacy and is committed to protecting
+                your personal information.
+            </p>
+
+            <br>
+
+            <p>
+                This Privacy Policy explains how Daily Fresh collects,
+                uses, stores, and protects information when you use
+                the Daily Fresh mobile application and related services.
+            </p>
+
+            <br>
+
+            <p>
+                By using Daily Fresh, you agree to the practices
+                described in this Privacy Policy.
+            </p>
+        </div>
+
+        <section class="section" id="information">
+            <h2>1. Information We Collect</h2>
+
+            <p>
+                Depending on how you use the Daily Fresh application,
+                we may collect the following information:
+            </p>
+
+            <h3>A. Personal Information</h3>
+
+            <p>
+                When you create an account or place an order,
+                we may collect:
+            </p>
+
+            <ul>
+                <li>Name</li>
+                <li>Mobile phone number</li>
+                <li>Email address, where provided</li>
+                <li>Delivery address</li>
+                <li>Other information you provide while placing an order</li>
+            </ul>
+
+            <h3>B. Order Information</h3>
+
+            <p>
+                We may collect information relating to your orders,
+                including:
+            </p>
+
+            <ul>
+                <li>Products ordered</li>
+                <li>Quantity</li>
+                <li>Order amount</li>
+                <li>Delivery details</li>
+                <li>Order status</li>
+                <li>Refund or cancellation information</li>
+            </ul>
+
+            <h3>C. Payment Information</h3>
+
+            <p>
+                Payments may be processed through third-party
+                payment providers.
+            </p>
+
+            <p>
+                Daily Fresh does not intend to store complete
+                debit-card, credit-card, UPI, or banking credentials
+                on its own servers unless specifically stated
+                in the application.
+            </p>
+
+            <p>
+                Payment providers may process payment information
+                according to their own privacy policies and
+                security practices.
+            </p>
+
+            <h3>D. Device and Technical Information</h3>
+
+            <p>
+                We may automatically receive limited technical
+                information such as:
+            </p>
+
+            <ul>
+                <li>Device type</li>
+                <li>Operating system</li>
+                <li>App version</li>
+                <li>IP address</li>
+                <li>Crash and diagnostic information</li>
+                <li>Basic application usage information</li>
+            </ul>
+
+            <p>
+                The information collected depends on the technologies
+                and third-party services used by the application.
+            </p>
+        </section>
+
+        <section class="section" id="location">
+            <h2>2. Location Information</h2>
+
+            <p>
+                Daily Fresh may request location access if it is
+                required to provide delivery-related functionality.
+            </p>
+
+            <p>For example, location information may be used to:</p>
+
+            <ul>
+                <li>Help identify your delivery area</li>
+                <li>Improve delivery accuracy</li>
+                <li>Provide location-based services</li>
+                <li>Help determine whether delivery is available in your area</li>
+            </ul>
+
+            <p>
+                If location access is not required for a particular
+                feature, you may deny the permission through your
+                device settings.
+            </p>
+        </section>
+
+        <section class="section" id="usage">
+            <h2>3. How We Use Your Information</h2>
+
+            <p>We may use collected information to:</p>
+
+            <ul>
+                <li>Create and manage your account</li>
+                <li>Process and deliver orders</li>
+                <li>Contact you regarding your orders</li>
+                <li>Provide customer support</li>
+                <li>Process payments and refunds through applicable payment providers</li>
+                <li>Send order notifications</li>
+                <li>Improve our products and services</li>
+                <li>Prevent fraud and misuse</li>
+                <li>Maintain application security</li>
+                <li>Troubleshoot technical problems</li>
+                <li>Comply with applicable legal requirements</li>
+            </ul>
+
+            <p>
+                We will not use personal information for purposes
+                unrelated to the operation of Daily Fresh unless
+                permitted or required by applicable law.
+            </p>
+        </section>
+
+        <section class="section" id="sharing">
+            <h2>4. Sharing of Information</h2>
+
+            <p>
+                We may share information with service providers
+                when necessary to operate Daily Fresh.
+            </p>
+
+            <p>These may include:</p>
+
+            <ul>
+                <li>Payment service providers</li>
+                <li>Delivery partners</li>
+                <li>Cloud hosting providers</li>
+                <li>Analytics or crash-reporting providers</li>
+                <li>Communication or notification service providers</li>
+                <li>Customer-support providers</li>
+            </ul>
+
+            <p>
+                We may also disclose information when required by law,
+                legal process, government authority, or to protect
+                the rights, safety, and security of Daily Fresh,
+                our users, or others.
+            </p>
+
+            <p>
+                We do not sell your personal information as a
+                business practice.
+            </p>
+        </section>
+
+        <section class="section" id="payment">
+            <h2>5. Payment Security</h2>
+
+            <p>
+                Payments may be handled by third-party payment providers.
+            </p>
+
+            <p>
+                Daily Fresh does not request or intentionally store
+                your complete payment credentials unless explicitly
+                stated.
+            </p>
+
+            <p>
+                You should review the privacy policy and terms
+                of the payment provider you use.
+            </p>
+        </section>
+
+        <section class="section" id="security">
+            <h2>6. Data Security</h2>
+
+            <p>
+                We take reasonable technical and organizational
+                measures to protect personal information against
+                unauthorized access, alteration, disclosure,
+                or destruction.
+            </p>
+
+            <p>
+                However, no electronic transmission or storage
+                system can be guaranteed to be completely secure.
+            </p>
+        </section>
+
+        <section class="section" id="retention">
+            <h2>7. Data Retention</h2>
+
+            <p>
+                We retain personal information only for as long
+                as reasonably necessary for the purposes described
+                in this Privacy Policy, including providing services,
+                maintaining business records, resolving disputes,
+                preventing fraud, and complying with legal obligations.
+            </p>
+
+            <p>
+                When information is no longer required, we may delete,
+                anonymize, or securely dispose of it, subject to
+                applicable legal requirements.
+            </p>
+        </section>
+
+        <section class="section" id="deletion">
+            <h2>8. Account Deletion</h2>
+
+            <p>
+                If you have created an account with Daily Fresh,
+                you may request deletion of your account and
+                associated personal information.
+            </p>
+
+            <p><strong>You can request account deletion through:</strong></p>
+
+            <ul>
+                <li>
+                    <strong>In-app:</strong>
+                    [Account → Settings → Delete Account]
+                </li>
+                <li>
+                    <strong>Web:</strong>
+                    [Account deletion webpage URL]
+                </li>
+            </ul>
+
+            <p>
+                After receiving a valid deletion request, we will
+                delete the information associated with your account,
+                except information that we are required or legally
+                permitted to retain.
+            </p>
+
+            <p>
+                Google Play requires apps that allow account creation
+                to provide an accessible account-deletion process,
+                including an external web mechanism.
+            </p>
+        </section>
+
+        <section class="section" id="children">
+            <h2>9. Children's Privacy</h2>
+
+            <p>
+                Daily Fresh is not specifically directed toward children.
+            </p>
+
+            <p>
+                We do not knowingly collect personal information
+                from children in violation of applicable laws.
+            </p>
+
+            <p>
+                If you believe that a child has provided personal
+                information to us, please contact us so that we
+                can review and take appropriate action.
+            </p>
+        </section>
+
+        <section class="section" id="third-party">
+            <h2>10. Third-Party Services</h2>
+
+            <p>
+                Daily Fresh may use third-party services to operate,
+                maintain, secure, analyze, or improve the application.
+            </p>
+
+            <p>
+                Such services may have their own privacy policies
+                and may process information according to their
+                respective terms.
+            </p>
+
+            <p>
+                We will disclose applicable third-party data practices
+                as required by law and Google Play policies.
+            </p>
+        </section>
+
+        <section class="section" id="notifications">
+            <h2>11. Notifications</h2>
+
+            <p>
+                Daily Fresh may send notifications relating to:
+            </p>
+
+            <ul>
+                <li>Order confirmation</li>
+                <li>Order status</li>
+                <li>Delivery updates</li>
+                <li>Payment or refund updates</li>
+                <li>Important service information</li>
+                <li>Promotional offers, where applicable</li>
+            </ul>
+
+            <p>
+                You can control certain notification permissions
+                through your device settings.
+            </p>
+        </section>
+
+        <section class="section" id="choices">
+            <h2>12. Your Privacy Choices</h2>
+
+            <p>
+                Depending on applicable law, you may have rights
+                regarding your personal information, including
+                the ability to:
+            </p>
+
+            <ul>
+                <li>Access information we hold about you</li>
+                <li>Request correction of inaccurate information</li>
+                <li>Request deletion of your account and personal information</li>
+                <li>Withdraw certain permissions</li>
+                <li>Contact us regarding privacy concerns</li>
+            </ul>
+
+            <p>
+                Some information may need to be retained where
+                required by law or for legitimate business purposes.
+            </p>
+        </section>
+
+        <section class="section" id="changes">
+            <h2>13. Changes to This Privacy Policy</h2>
+
+            <p>
+                We may update this Privacy Policy from time to time.
+            </p>
+
+            <p>
+                When we make changes, we will update the
+                "Last Updated" date.
+            </p>
+
+            <p>
+                We recommend reviewing this Privacy Policy periodically.
+            </p>
+        </section>
+
+        <section class="section" id="contact">
+            <h2>14. Contact Us</h2>
+
+            <p>
+                If you have questions, concerns, or requests regarding
+                this Privacy Policy, please contact us:
+            </p>
+
+            <div class="contact-box">
+                <p><strong>Daily Fresh</strong></p>
+                <p>Email: [Your Email Address]</p>
+                <p>Phone/WhatsApp: [Your Phone Number]</p>
+                <p>Address: [Your Business Address]</p>
+                <p>Website: [Your Website]</p>
+            </div>
+        </section>
+
+        <section class="section" id="consent">
+            <h2>15. Consent</h2>
+
+            <p>
+                By using Daily Fresh, you acknowledge that you have
+                read and understood this Privacy Policy and agree
+                to the collection and use of information as described
+                above, subject to applicable law.
+            </p>
+        </section>
+
+        <div class="acknowledgement">
+            Your privacy is important to us. Thank you for trusting
+            Daily Fresh.
+        </div>
+
+    </article>
+
+</main>
+
+<footer>
+    <p>
+        © <span id="year"></span> <strong>Daily Fresh</strong>.
+        All rights reserved.
+    </p>
+
+    <div class="policy-links">
+        <a href="index.html">Terms & Conditions</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+
+    <p style="margin-top: 12px;">
+        Freshness delivered to your doorstep.
+    </p>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
